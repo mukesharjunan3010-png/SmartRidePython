@@ -97,3 +97,6 @@ TEMPLATES = [
         },
     },
 ]
+CORS_ALLOWED_ORIGINS = [
+    "https://smart-ride-react.vercel.app",
+]
